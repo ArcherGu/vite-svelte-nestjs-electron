@@ -2,7 +2,7 @@
   "name": "vite-svelte-nestjs-electron",
   "type": "module",
   "version": "0.0.0",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "description": "Vite + Svelte + Electron with Doubleshot, so fast! ⚡",
   "main": "dist/main/index.cjs",
   "scripts": {
@@ -15,7 +15,7 @@
     "check": "pnpm run typecheck && pnpm run typecheck:node",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "postinstall": "npx simple-git-hooks && electron-builder install-app-deps"
+    "postinstall": "electron-builder install-app-deps"
   },
   "dependencies": {
     "@doubleshot/nest-electron": "^0.2.16",
@@ -31,18 +31,18 @@
     "@tsconfig/svelte": "^5.0.9",
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
-    "electron": "^45.5.0",
+    "electron": "^45.6.0",
     "electron-builder": "^26.18.0",
     "eslint": "^10.16.0",
     "eslint-plugin-svelte": "^3.24.1",
     "lint-staged": "^17.6.3",
     "rimraf": "^6.1.4",
     "simple-git-hooks": "^2.14.0",
-    "svelte": "^5.59.2",
-    "svelte-check": "^4.7.8",
+    "svelte": "^5.60.0",
+    "svelte-check": "^4.7.9",
     "tslib": "^2.9.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vite-plugin-doubleshot": "^0.0.26"
   },
   "simple-git-hooks": {
