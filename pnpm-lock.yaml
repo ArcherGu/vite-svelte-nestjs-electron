@@ -228,7 +228,7 @@ importers:
     devDependencies:
       '@lightwing/eslint-config':
         specifier: ^1.0.160
-        version: 1.0.160(@typescript-eslint/typescript-estree@8.70.0(@typescript/typescript6@6.0.2)(supports-color@7.2.0))(@typescript-eslint/utils@8.70.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.35)(eslint-plugin-svelte@3.25.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(svelte-eslint-parser@1.10.1(svelte@5.64.0(@typescript-eslint/types@8.67.0)))
+        version: 1.0.160(@typescript-eslint/typescript-estree@8.70.0(@typescript/typescript6@6.0.2)(supports-color@7.2.0))(@typescript-eslint/utils@8.70.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.35)(eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(svelte-eslint-parser@1.10.1(svelte@5.64.0(@typescript-eslint/types@8.67.0)))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.2
         version: 7.4.0(svelte@5.64.0(@typescript-eslint/types@8.67.0))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))
@@ -252,7 +252,7 @@ importers:
         version: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
       eslint-plugin-svelte:
         specifier: ^3.24.1
-        version: 3.25.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0))
+        version: 3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0))
       lint-staged:
         specifier: ^17.6.3
         version: 17.7.1
@@ -2508,8 +2508,8 @@ packages:
     peerDependencies:
       eslint: '>=9.38.0'
 
-  eslint-plugin-svelte@3.25.0:
-    resolution: {integrity: sha512-SEhyy93EdghZz+Xdx1q5W8l2aa7W/ibPw3vYK/BO2yxQTrPg+f/U0hA2u1EFEZBexl76IuXrq0HNRmTjANCx+g==}
+  eslint-plugin-svelte@3.26.0:
+    resolution: {integrity: sha512-6qftJH6E776MA80Dqkbxcbg1nE8mn/YqIzEJhM+204NxgQe3sVKSwghCUczLcDM8BMBlX0XNnq6tNFLd5KX8mA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.1 || ^9.0.0 || ^10.0.0
@@ -4354,7 +4354,7 @@ packages:
 
 snapshots:
 
-  '@antfu/eslint-config@9.5.1(b2aae7a734376423da915c4d09b61742)':
+  '@antfu/eslint-config@9.5.1(60d6236ee69dd1cc2f5b4d5607ead02d)':
     dependencies:
       '@antfu/install-pkg': 2.0.1
       '@clack/prompts': 1.7.0
@@ -4398,7 +4398,7 @@ snapshots:
       '@unocss/eslint-plugin': 66.10.2(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-format: 2.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
       eslint-plugin-react-refresh: 0.5.6(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
-      eslint-plugin-svelte: 3.25.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0))
+      eslint-plugin-svelte: 3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0))
       svelte-eslint-parser: 1.10.1(svelte@5.64.0(@typescript-eslint/types@8.67.0))
     transitivePeerDependencies:
       - '@eslint/json'
@@ -5031,9 +5031,9 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lightwing/eslint-config@1.0.160(@typescript-eslint/typescript-estree@8.70.0(@typescript/typescript6@6.0.2)(supports-color@7.2.0))(@typescript-eslint/utils@8.70.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.35)(eslint-plugin-svelte@3.25.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(svelte-eslint-parser@1.10.1(svelte@5.64.0(@typescript-eslint/types@8.67.0)))':
+  '@lightwing/eslint-config@1.0.160(@typescript-eslint/typescript-estree@8.70.0(@typescript/typescript6@6.0.2)(supports-color@7.2.0))(@typescript-eslint/utils@8.70.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.35)(eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(svelte-eslint-parser@1.10.1(svelte@5.64.0(@typescript-eslint/types@8.67.0)))':
     dependencies:
-      '@antfu/eslint-config': 9.5.1(b2aae7a734376423da915c4d09b61742)
+      '@antfu/eslint-config': 9.5.1(60d6236ee69dd1cc2f5b4d5607ead02d)
       '@eslint-react/eslint-plugin': 5.19.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
       '@unocss/eslint-plugin': 66.10.2(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
       eslint: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
@@ -6556,7 +6556,7 @@ snapshots:
       regexp-ast-analysis: 0.7.1
       scslre: 0.3.0
 
-  eslint-plugin-svelte@3.25.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)):
+  eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(svelte@5.64.0(@typescript-eslint/types@8.67.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
       '@jridgewell/sourcemap-codec': 1.6.0
